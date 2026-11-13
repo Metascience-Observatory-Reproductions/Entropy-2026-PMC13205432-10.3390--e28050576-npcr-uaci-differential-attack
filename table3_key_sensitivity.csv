@@ -1,0 +1,5 @@
+Figure,Decryption Key,Pixel Difference Ratio
+Figure 12a,"key0 = {a, b, x0, y0}",0.0%
+Figure 12b,"key1 = {a + 10−14, b, x0, y0}",99.6330%
+Figure 12c,"key2 = {a, b, x0 + 10−14, y0}",99.5987%
+Figure 12d,"key3 = {a, b, x0, y0 + 10−14}",99.6075%
